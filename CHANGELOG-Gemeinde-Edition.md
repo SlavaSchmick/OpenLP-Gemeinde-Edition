@@ -3,7 +3,7 @@
 Alle Versionen der Gemeinde-Edition, die neueste oben. Die Änderungen des offiziellen OpenLP stehen in `CHANGELOG.rst`.
 Downloads: [Releases](https://github.com/SlavaSchmick/OpenLP-Gemeinde-Edition/releases)
 
-## Noch nicht veröffentlicht
+## 3.1.7+gemeinde.6 – 21.12.2026
 
 ### Neu
 
@@ -33,6 +33,9 @@ Downloads: [Releases](https://github.com/SlavaSchmick/OpenLP-Gemeinde-Edition/re
 
 ### Behoben
 
+- **Vorschau und Live-Ansicht im OpenLP-Fenster verrutschten:** Nach dem Verkleinern und Vergrößern des Fensters
+  rutschte der Text nach oben, bis nur noch eine Zeile zu sehen war. Die Anzeige wird jetzt bei jeder Größenänderung
+  neu eingepasst.
 - Folientitel und Notizen von PowerPoint-Präsentationen zeigen Umlaute wieder richtig („für“ statt „fÃ¼r“).
 - **Beamer (z. B. Acer) ließ sich nicht abdunkeln und nicht aus dem Standby einschalten:** Der Beamer hängt an seine
   Antworten ein unsichtbares NUL-Zeichen an. OpenLP verstand die Antworten dadurch nicht, kannte weder den

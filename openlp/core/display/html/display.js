@@ -1863,6 +1863,12 @@ var Display = {
    */
   setScale: function(scale) {
     document.body.style.zoom = scale+"%";
+    // Reveal sizes the slides in px when the window is resized, which happens before OpenLP sets the new zoom of the
+    // preview. Lay them out again with the new zoom, or the text slides up (or down) in the preview and live view after
+    // the OpenLP window was made smaller or larger.
+    if (typeof Reveal !== "undefined" && Reveal.isReady && Reveal.isReady()) {
+      Reveal.layout();
+    }
   },
   /**
    * In order to check if a font exists, we need a container to do
